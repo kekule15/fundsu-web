@@ -1,0 +1,8 @@
+/* App shell layout — dark (Slice 1). Sidebar/navbar detail lives in their own files. */
+.layout-container { display: flex; flex-direction: column; min-height: 100vh; }
+.layout-main { display: flex; flex: 1; min-height: 0; }
+.main-content { flex: 1; min-width: 0; overflow-y: auto; }
+.layout-main > .main-content { padding-top: 72px; }
+.main-content::-webkit-scrollbar { width: 8px; }
+.main-content::-webkit-scrollbar-thumb { background: rgba(167,165,255,.28); border-radius: 99px; }
+.main-content::-webkit-scrollbar-track { background: transparent; }

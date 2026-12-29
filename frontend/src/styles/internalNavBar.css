@@ -1,0 +1,17 @@
+/* Internal page title bar — dark (Slice 1) */
+.internal-nav-bar { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
+.nav-title-container { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex: 1; min-width: 0; }
+.internal-nav-title { font-size: 1.9rem; font-weight: 800; letter-spacing: -.025em; color: var(--fu-text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.create-btn {
+  padding: .72rem 1.2rem; background: var(--fu-accent-gradient); color: #fff;
+  border-radius: 99px; border: none; cursor: pointer; font-weight: 700; font-size: .92rem;
+  box-shadow: 0 10px 26px rgba(124,92,255,.35); white-space: nowrap;
+}
+.create-btn:hover { filter: brightness(1.08); transform: translateY(-1px); }
+.back-button {
+  background: var(--fu-surface); border: 1px solid var(--fu-border); border-radius: 99px;
+  padding: .55rem 1rem; cursor: pointer; font-size: .9rem; font-weight: 600; color: var(--fu-text-2);
+  display: flex; align-items: center; gap: .25rem; white-space: nowrap;
+}
+.back-button:hover { background: var(--fu-surface-hover); color: var(--fu-text); }
+@media (max-width: 768px) { .internal-nav-title { font-size: 1.45rem; } .create-btn { padding: .55rem .9rem; font-size: .82rem; } }

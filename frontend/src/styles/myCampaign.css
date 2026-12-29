@@ -1,0 +1,78 @@
+
+
+.my-campaigns-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 0rem;
+}
+
+/* Insights Outer Card */
+.insights-section {
+  background: #ffffff;
+  border-radius: 1rem;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  
+}
+
+/* Insights Grid */
+.insights-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .insights-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .insights-section {
+   margin-right: 4rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .insights-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .insights-section {
+   margin-right: 4rem;
+  }
+}
+
+/* Insight Card */
+.insight-card {
+  background: #f9fafb;
+  border-radius: 0.75rem;
+  padding: 0.8rem;
+  text-align: center;
+}
+
+.insight-card h3 {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-bottom: 0.4rem;
+}
+
+.insight-card p {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Mobile adjustments */
+@media (max-width: 480px) {
+  .insight-card {
+    padding: 0.6rem;
+  }
+
+  .insight-card h3 {
+    font-size: 0.75rem;
+  }
+
+  .insight-card p {
+    font-size: 0.9rem;
+  }
+}

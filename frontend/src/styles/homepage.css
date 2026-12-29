@@ -1,0 +1,13 @@
+/* Homepage shell spacing — dark (Slice 1) */
+.homepage-layout { display: flex; width: 100%; min-height: calc(100vh - 72px); }
+.main-content-container { flex: 1; min-width: 0; }
+.homepage-layout .main-content { padding: 2rem; width: 100%; box-sizing: border-box; max-width: 1180px; margin: 0 auto; }
+.floating-right-container { width: 320px; flex-shrink: 0; position: relative; padding: 2rem 1.5rem 2rem 0; }
+.pageTitle { font-size: 2rem; font-weight: 800; letter-spacing: -.02em; margin-bottom: 1.5rem; color: var(--fu-text); }
+@media (max-width: 1024px) {
+  .homepage-layout { flex-direction: column; }
+  .homepage-layout .main-content { padding: 1.25rem; }
+  .floating-right-container { width: 100%; padding: 0 1.25rem 2rem; }
+  .pageTitle { font-size: 1.6rem; }
+}
+@media (max-width: 560px) { .homepage-layout .main-content { padding: 1rem; } .pageTitle { font-size: 1.4rem; } }

@@ -1,0 +1,37 @@
+/* Wallet gate — Slice 3 */
+.connect-wallet-container{max-width:720px;margin:0 auto;padding:36px;border:1px solid var(--fu-border);border-radius:var(--fu-radius-lg);background:var(--fu-surface);box-shadow:var(--fu-shadow)}
+.connect-wallet-header h1{font-size:28px;letter-spacing:-.02em}
+.connect-wallet-header p{margin-top:10px;color:var(--fu-text-2);line-height:1.6}
+.wallet-gate-note{display:flex;gap:8px;align-items:flex-start;margin-top:16px;padding:14px 16px;border:1px solid var(--fu-border);border-radius:var(--fu-radius);background:var(--fu-bg-elevated);color:var(--fu-text-2);font-size:13px;line-height:1.55}
+.wallet-gate-note svg{color:var(--fu-accent-2);flex-shrink:0;margin-top:1px}
+.wallet-options-tabs{display:flex;gap:6px;margin:26px 0;padding:6px;border-radius:999px;background:var(--fu-bg-elevated);border:1px solid var(--fu-border)}
+.tab-button{flex:1;padding:11px;border:0;border-radius:999px;background:transparent;color:var(--fu-text-2);font-weight:600;cursor:pointer}
+.tab-button.active{background:var(--fu-accent-gradient);color:#fff}
+.warning-banner{padding:18px;border:1px solid rgba(255,184,77,.4);border-radius:var(--fu-radius);background:rgba(255,184,77,.08)}
+.warning-banner h3{display:flex;gap:8px;align-items:center;color:var(--fu-warning);font-size:16px}
+.warning-banner p,.seed-phrase-display>p,.manual-import>p,.upload-section p,.confirm-seed-phrase>p{margin-top:8px;color:var(--fu-text-2);line-height:1.6;font-size:14px}
+.seed-phrase-display,.manual-import,.upload-section{margin-top:24px}
+.seed-phrase-display h3,.manual-import h3,.upload-section h3{font-size:16px}
+.seed-phrase-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px;position:relative}
+.seed-phrase-grid.is-blurred .seed-word{filter:blur(7px);user-select:none}
+.seed-word{display:flex;gap:8px;padding:12px;border:1px solid var(--fu-border);border-radius:var(--fu-radius-sm);background:var(--fu-bg-elevated);font-family:ui-monospace,monospace;font-size:14px}
+.word-number{color:var(--fu-text-3)}
+.seed-actions,.gate-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.copy-button,.download-button,.upload-button,.back-button,.reveal-button{display:inline-flex;align-items:center;gap:7px;padding:11px 18px;border:1px solid var(--fu-border-strong);border-radius:999px;background:rgba(255,255,255,.04);color:var(--fu-text);font-weight:600;cursor:pointer}
+.continue-button,.import-button,.verify-button,.generate-button{display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:13px 24px;border:0;border-radius:999px;background:var(--fu-accent-gradient);color:#fff;font-weight:700;cursor:pointer}
+.continue-button:disabled,.import-button:disabled,.generate-button:disabled{opacity:.45;cursor:not-allowed}
+.confirmation-check{margin-top:20px;color:var(--fu-text-2);font-size:14px}
+.confirmation-check label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;line-height:1.5}
+.confirmation-check input{margin-top:3px;accent-color:var(--fu-accent)}
+.divider{display:flex;align-items:center;gap:14px;margin:28px 0;color:var(--fu-text-3);font-size:12px;font-weight:700;letter-spacing:.1em}
+.divider::before,.divider::after{content:"";flex:1;height:1px;background:var(--fu-border)}
+.seed-word-input,.verification-word-input{display:flex;align-items:center;gap:8px}
+.seed-word-input label,.verification-word-input label{color:var(--fu-text-3);font-size:13px;min-width:20px}
+.seed-word-input input,.verification-word-input input{flex:1;min-width:0;padding:11px 12px;border:1px solid var(--fu-border);border-radius:var(--fu-radius-sm);background:var(--fu-bg-elevated);color:var(--fu-text);font-size:14px;outline:0}
+.seed-word-input input:focus,.verification-word-input input:focus{border-color:var(--fu-accent)}
+.verification-words{display:flex;flex-direction:column;gap:12px;margin-top:20px;max-width:360px}
+.error-message{margin-top:16px;padding:12px 16px;border:1px solid rgba(255,107,122,.45);border-radius:var(--fu-radius-sm);background:rgba(255,107,122,.1);color:var(--fu-danger);font-size:14px}
+.confirm-seed-phrase{max-width:720px;margin:0 auto;padding:36px;border:1px solid var(--fu-border);border-radius:var(--fu-radius-lg);background:var(--fu-surface)}
+.confirm-seed-phrase h2{margin-top:20px;font-size:24px}
+.import-progress{margin-top:12px;color:var(--fu-text-3);font-size:13px}
+@media(max-width:640px){.connect-wallet-container,.confirm-seed-phrase{padding:24px}.seed-phrase-grid{grid-template-columns:repeat(2,1fr)}}

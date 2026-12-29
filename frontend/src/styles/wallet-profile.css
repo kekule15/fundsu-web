@@ -1,0 +1,52 @@
+/* Wallet + Profile + transactions — Slice 5 */
+.wallet-page,.profile-container{display:flex;flex-direction:column;gap:24px}
+.card,.profile-card{padding:28px;border:1px solid var(--fu-border);border-radius:var(--fu-radius-lg);background:var(--fu-surface);box-shadow:var(--fu-shadow)}
+.wallet-info{display:flex;flex-direction:column;gap:14px;margin-top:18px}
+.wallet-detail,.user-detail{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.detail-label{color:var(--fu-text-3);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.wallet-address{font-family:ui-monospace,monospace;color:var(--fu-text-2)}
+.wallet-balance{font-size:28px;font-weight:800;letter-spacing:-.02em}
+.copy-btn{padding:6px 12px;border:1px solid var(--fu-border-strong);border-radius:999px;background:transparent;color:var(--fu-text-2);font-size:12px;font-weight:600;cursor:pointer}
+.copy-btn:hover{color:var(--fu-text);border-color:var(--fu-accent)}
+.wallet-buttons{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+.wallet-btn{padding:13px 24px;border-radius:999px;font-weight:700;cursor:pointer}
+.deposit-btn{border:0;background:var(--fu-accent-gradient);color:#fff}
+.wallet-btn.withdraw-btn{border:1px solid var(--fu-border-strong);background:transparent;color:var(--fu-text)}
+.wallet-note{margin-top:14px;color:var(--fu-text-3);font-size:13px;line-height:1.6}
+.transaction-list{display:flex;flex-direction:column;gap:12px;margin-top:18px}
+.transaction-card{display:flex;gap:14px;padding:16px;border:1px solid var(--fu-border);border-radius:var(--fu-radius);background:var(--fu-bg-elevated)}
+.tx-icon-container{display:grid;place-items:center;width:42px;height:42px;flex:none;border-radius:12px;background:var(--fu-surface-2);color:var(--fu-accent-2)}
+.tx-content{flex:1;min-width:0}
+.tx-header,.tx-details{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tx-type{font-weight:700;text-transform:capitalize}
+.tx-date,.tx-user,.tx-description{color:var(--fu-text-3);font-size:13px}
+.tx-amount{font-weight:700;color:var(--fu-accent-2)}
+.tx-meta{display:flex;gap:10px;align-items:center;margin-top:8px}
+.tx-hash{font-family:ui-monospace,monospace;font-size:12px;color:var(--fu-text-3)}
+.empty-text{color:var(--fu-text-2);padding:20px 0}
+.profile-header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.profile-title{font-size:28px;letter-spacing:-.02em}
+.profile-actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn-primary{padding:12px 22px;border:0;border-radius:999px;background:var(--fu-accent-gradient);color:#fff;font-weight:700;cursor:pointer}
+.btn-secondary,.btn-cancel{padding:12px 22px;border:1px solid var(--fu-border-strong);border-radius:999px;background:transparent;color:var(--fu-text);font-weight:600;cursor:pointer}
+.btn-logout{padding:12px 22px;border:1px solid rgba(255,92,122,.45);border-radius:999px;background:transparent;color:var(--fu-danger);font-weight:600;cursor:pointer}
+.profile-section{padding:22px 0;border-bottom:1px solid var(--fu-border)}
+.profile-section:last-child{border-bottom:0}
+.profile-info-grid{display:grid;grid-template-columns:180px 1fr;gap:28px;margin-top:18px}
+.profile-image-container img{border-radius:50%}
+.user-name{font-size:24px}
+.user-bio{margin:8px 0 16px;color:var(--fu-text-2);line-height:1.6}
+.detail-value{color:var(--fu-text-2)}
+.detail-link{color:var(--fu-accent-2)}
+.form-group{display:flex;flex-direction:column;gap:8px;margin-bottom:16px;font-weight:600;font-size:14px}
+.form-group input,.form-group textarea,.image-url-input input{padding:12px 14px;border:1px solid var(--fu-border);border-radius:var(--fu-radius-sm);background:var(--fu-bg-elevated);color:var(--fu-text);font-size:15px;outline:0;font-family:inherit}
+.form-group input:focus,.form-group textarea:focus,.image-url-input input:focus{border-color:var(--fu-accent)}
+.image-url-input{display:flex;flex-direction:column;gap:8px;margin-top:14px;font-size:13px;font-weight:600}
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:18px}
+.stat-card{padding:18px;border:1px solid var(--fu-border);border-radius:var(--fu-radius);background:var(--fu-bg-elevated)}
+.stat-value{font-size:24px;font-weight:800}
+.stat-label{margin-top:4px;color:var(--fu-text-3);font-size:12px;text-transform:uppercase;letter-spacing:.04em;font-weight:600}
+.not-found{display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:56px 36px;border:1px solid var(--fu-border);border-radius:var(--fu-radius-lg);background:var(--fu-surface)}
+.not-found h1{font-size:44px;letter-spacing:-.03em}
+.not-found p{color:var(--fu-text-2);line-height:1.6}
+@media(max-width:720px){.profile-info-grid{grid-template-columns:1fr}.card,.profile-card{padding:22px}}

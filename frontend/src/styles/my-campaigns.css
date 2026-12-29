@@ -1,0 +1,50 @@
+/* My Campaigns + create + detail — Slice 4 */
+.my-campaigns-page{display:flex;flex-direction:column;gap:28px}
+.insights-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
+.insight-card{padding:20px;border:1px solid var(--fu-border);border-radius:var(--fu-radius-lg);background:var(--fu-surface)}
+.insight-card h3{color:var(--fu-text-3);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+.insight-card p{margin-top:8px;font-size:26px;font-weight:800;letter-spacing:-.02em}
+.section-title{font-size:22px;margin-bottom:16px}
+.my-empty{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:36px;border:1px dashed var(--fu-border-strong);border-radius:var(--fu-radius-lg);background:var(--fu-surface)}
+.my-empty p{color:var(--fu-text-2);line-height:1.6;max-width:520px}
+.create-campaign-card,.campaign-details{padding:32px;border:1px solid var(--fu-border);border-radius:var(--fu-radius-lg);background:var(--fu-surface);box-shadow:var(--fu-shadow)}
+.create-form{display:flex;flex-direction:column;gap:18px}
+.create-form label{display:flex;flex-direction:column;gap:8px;font-weight:600;font-size:14px}
+.create-form input,.create-form textarea,.amount-input input{padding:13px 15px;border:1px solid var(--fu-border);border-radius:var(--fu-radius-sm);background:var(--fu-bg-elevated);color:var(--fu-text);font-size:15px;outline:0;font-family:inherit}
+.create-form input:focus,.create-form textarea:focus,.amount-input input:focus{border-color:var(--fu-accent)}
+.create-form .hint{color:var(--fu-text-3);font-size:12px;font-weight:400}
+.fixed-textarea{min-height:130px;resize:vertical}
+.error-text{color:var(--fu-danger);font-size:14px}
+.success-text{color:var(--fu-accent-2);font-size:14px}
+.submit-btn,.support-btn,.withdraw-btn,.donate-btn,.connect-wallet-btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border:0;border-radius:999px;background:var(--fu-accent-gradient);color:#fff;font-weight:700;cursor:pointer}
+.submit-btn:disabled,.donate-btn:disabled,.withdraw-btn:disabled{opacity:.5;cursor:not-allowed}
+.cancel-btn{padding:13px 22px;border:1px solid var(--fu-border-strong);border-radius:999px;background:transparent;color:var(--fu-text);font-weight:600;cursor:pointer}
+.preview-img{width:100%;border-radius:var(--fu-radius);margin-top:18px;aspect-ratio:16/9;object-fit:cover}
+.details-title{font-size:32px;letter-spacing:-.02em}
+.image-container{margin-top:20px;border-radius:var(--fu-radius-lg);overflow:hidden}
+.details-image{width:100%;aspect-ratio:16/7;object-fit:cover;display:block}
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:24px}
+.info-item{padding:16px;border:1px solid var(--fu-border);border-radius:var(--fu-radius);background:var(--fu-bg-elevated)}
+.info-label{display:block;color:var(--fu-text-3);font-size:12px;text-transform:uppercase;letter-spacing:.05em;font-weight:600}
+.info-value{display:block;margin-top:6px;font-size:18px;font-weight:700}
+.campaign-details .progress-container{margin-top:24px}
+.campaign-details .progress-bar{height:10px;border-radius:999px;background:var(--fu-surface-hover);overflow:hidden}
+.campaign-details .progress-bar-fill{height:100%;background:var(--fu-accent-gradient)}
+.campaign-details .progress-text{display:flex;justify-content:space-between;margin-top:8px;color:var(--fu-text-2);font-size:14px}
+.description-section,.author-section,.transaction-section{margin-top:28px}
+.description-section p{margin-top:10px;color:var(--fu-text-2);line-height:1.7}
+.author-info{display:flex;gap:14px;align-items:center;margin-top:14px}
+.author-avatar img{width:52px;height:52px;border-radius:50%;object-fit:cover;background:var(--fu-surface-2)}
+.wallet-address{color:var(--fu-text-3);font-family:ui-monospace,monospace;font-size:13px}
+.author-bio{color:var(--fu-text-2);margin-top:4px}
+.action-buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;align-items:center}
+.closed-badge{padding:10px 16px;border-radius:999px;background:var(--fu-surface-2);color:var(--fu-text-2);font-weight:600}
+.support-dialog-overlay{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:20px;background:rgba(4,5,12,.72);backdrop-filter:blur(6px)}
+.support-dialog{width:min(440px,100%);padding:28px;border:1px solid var(--fu-border-strong);border-radius:var(--fu-radius-lg);background:var(--fu-surface)}
+.support-dialog h3{font-size:20px}
+.dialog-campaign-info,.balance-info{margin-top:14px;color:var(--fu-text-2);line-height:1.6;font-size:14px}
+.amount-input{display:flex;flex-direction:column;gap:8px;margin-top:18px;font-weight:600;font-size:14px}
+.dialog-actions{display:flex;gap:10px;margin-top:22px}
+.loader{display:inline-block;width:16px;height:16px;border:2px solid rgba(255,255,255,.35);border-top-color:#fff;border-radius:50%;animation:fu-spin .7s linear infinite}
+@keyframes fu-spin{to{transform:rotate(360deg)}}
+@media(max-width:640px){.create-campaign-card,.campaign-details{padding:22px}.details-title{font-size:24px}}
