@@ -92,7 +92,7 @@ export default function CampaignDetails() {
           console.error("Error contributing:", err);
           alert(`${err}.`);
         } finally {
-          await refreshCampaign().catch(() => undefined);
+           refreshCampaign();
         }
       } else {
         alert("Invalid amount");
@@ -116,7 +116,7 @@ export default function CampaignDetails() {
       console.error("Error contributing:", err);
       alert(`${err}.`);
     } finally {
-      await refreshCampaign().catch(() => undefined);
+      refreshCampaign();
     }
   };
 
@@ -216,7 +216,7 @@ export default function CampaignDetails() {
       </div>
       {isAuthor && (
         <div style={{ marginTop: 18 }}>
-          <ImageUpload folder="fundsu/campaigns" label={campaign.image_url || bannerUrl ? "Replace campaign banner" : "Add a campaign banner"} aspect="banner" value={bannerUrl || campaign.image_url || undefined} onUploaded={async (url) => { try { await updateDoc(doc(db, CAMPAIGN_COLLECTION, campaign.id), { image_url: url }); setBannerUrl(url); toast.success("Banner updated"); refreshCampaign().catch(() => undefined); } catch (err) { toast.error("Could not save banner", err instanceof Error ? err.message : String(err)); } }} />
+          <ImageUpload folder="fundsu/campaigns" label={campaign.image_url || bannerUrl ? "Replace campaign banner" : "Add a campaign banner"} aspect="banner" value={bannerUrl || campaign.image_url || undefined} onUploaded={async (url) => { try { await updateDoc(doc(db, CAMPAIGN_COLLECTION, campaign.id), { image_url: url }); setBannerUrl(url); toast.success("Banner updated"); refreshCampaign(); } catch (err) { toast.error("Could not save banner", err instanceof Error ? err.message : String(err)); } }} />
         </div>
       )}
 
