@@ -34,4 +34,7 @@
 .confirm-seed-phrase{max-width:720px;margin:0 auto;padding:36px;border:1px solid var(--fu-border);border-radius:var(--fu-radius-lg);background:var(--fu-surface)}
 .confirm-seed-phrase h2{margin-top:20px;font-size:24px}
 .import-progress{margin-top:12px;color:var(--fu-text-3);font-size:13px}
-@media(max-width:640px){.connect-wallet-container,.confirm-seed-phrase{padding:24px}.seed-phrase-grid{grid-template-columns:repeat(2,1fr)}}
+.seed-phrase-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.seed-word-input{min-width:0}
+.seed-word-input input{width:100%;box-sizing:border-box}
+@media(max-width:640px){.connect-wallet-container,.confirm-seed-phrase{padding:20px;border-radius:22px}.connect-wallet-header h1{font-size:24px}.seed-phrase-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.seed-word-input{gap:5px}.seed-word-input label{min-width:16px;font-size:12px}.seed-word-input input{padding:10px 9px;font-size:13px}.seed-word{padding:10px;font-size:13px;min-width:0;overflow:hidden;text-overflow:ellipsis}.wallet-options-tabs{margin:20px 0}.tab-button{padding:10px 6px;font-size:14px}.import-button,.continue-button,.generate-button{width:100%;justify-content:center}} 
